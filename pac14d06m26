@@ -1,0 +1,27 @@
+-- Create the Employees table
+CREATE TABLE Employees (
+    EmpID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Salary DECIMAL(10,2),
+    Age INT
+);
+-- Insert sample employee records
+INSERT INTO Employees (EmpID, Name, Department, Salary, Age)
+VALUES
+(1, 'Harsh', 'HR', 45000, 30),
+(2, 'Ravi', 'IT', 60000, 28),
+(3, 'Anita', 'Finance', 55000, 32),
+(4, 'Rahul', 'IT', 70000, 35),
+(5, 'Cristiano', 'Marketing', 50000, 29);
+-- Fetch all employee details
+SELECT * FROM Employees;
+-- Filter employees with Salary greater than 55,000
+SELECT * FROM Employees
+WHERE Salary > 55000;
+-- Sort employees by Salary (highest first)
+SELECT * FROM Employees
+ORDER BY Salary DESC;
+-- Display only Name and Salary of employees in IT department
+SELECT Name, Salary FROM Employees
+WHERE Department = 'IT';
